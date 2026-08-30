@@ -3,7 +3,7 @@ _In de workshop Visitekaartje van maandag 31/8/2026 wordt stap voor stap uitgele
 
 <!-- Uitleg opdracht, aanpak per fases van de DLC en bronnen. -->
 
-De eerste dag gaan we meteen aan de slag! Je gaat een eerse versie van je eigen visitekaartje ontwerpen en maken. Daarbij leer je hoe we bij FDND werken, hoe we opdrachten aanpakken met de development-lifecycle en hoe we GitHub gebruiken.
+De eerste dag gaan we meteen aan de slag! Je gaat een eerste versie van je eigen visitekaartje ontwerpen en maken. Daarbij leer je hoe we bij FDND werken, hoe we opdrachten aanpakken met de development-lifecycle en hoe we GitHub gebruiken.
 
 ### Aanpak
 
