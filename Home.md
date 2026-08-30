@@ -27,7 +27,7 @@ Deze leertaak wordt behandeld in de eerste week van Sprint 1 met verschillende w
 
 - [Visitekaartje ontwerpen, maken en online publiceren](wiki/1.-Visitekaartje-ontwerpen,-maken-en-online-publiceren) - Maandag
 - [CSS Basics, Properties en selectors](https://github.com/fdnd-task/your-tribe-profile-card/wiki/2.-CSS-Basics,-Properties-en-selectors) - Dinsdag
-- [Breakdown schets](breakdown-schets.md) - Woensdag
+- [Breakdown schets](https://github.com/fdnd-task/your-tribe-profile-card/wiki/3.-Breakdown-schets) - Woensdag
 - [Code/Design review visitekaartje](code-design-review-visitekaartje.md) - Vrijdag
 
 <!-- - [JS en Interactie](js-en-interactie.md) - Donderdag -->
