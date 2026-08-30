@@ -1,7 +1,4 @@
-
-
-
-# Visitekaartje ontwerpen, maken en online publiceren
+# Sprint 1: Your Tribe
 
 Ontwerp en maak met HTML, CSS en JS een visitekaartje.
 
