@@ -1,9 +1,11 @@
 
-![image](https://user-images.githubusercontent.com/1391509/188114337-54f6a9eb-dc0c-42e9-a455-6ac636edb7c6.jpeg)
+
 
 # Your Tribe - Visitekaartje
 
 Ontwerp en maak met HTML, CSS en JS een visitekaartje.
+
+![image](https://user-images.githubusercontent.com/1391509/188114337-54f6a9eb-dc0c-42e9-a455-6ac636edb7c6.jpeg)
 
 ### Context
 
