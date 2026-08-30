@@ -1,4 +1,4 @@
-_In de workshop Basics-Properties-en-Selectors van Dinsdag 1/9/2026 wordt uitgelegd wat je moet doen._
+_In de workshop Basics-Properties-en-Selectors van dinsdag 1/9/2026 wordt uitgelegd wat je moet doen._
 
 Gisteren ben je aan de slag gegaan met je eerste visitekaartje. Waarschijnlijk heb je wat teksten in HTML aangepast, en heb je een aantal _properties_ en _values_ in CSS (_Cascading Style Sheets_) veranderd. Misschien heb je ook al een _selector_ aangeraakt en naar je hand gezet, en vraag je je af wat nu de volgende stap is. In deze workshop gaan we iets dieper in op deze onderwerpen, bekijken we hoe uitgebreid CSS eigenlijk is, en staan we stil bij één van de coolste tools uit de gereedschapskist van een frontend developer!
 
