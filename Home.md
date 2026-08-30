@@ -1,7 +1,7 @@
 
 
 
-# Your Tribe - Visitekaartje
+# Visitekaartje ontwerpen, maken en online publiceren
 
 Ontwerp en maak met HTML, CSS en JS een visitekaartje.
 
