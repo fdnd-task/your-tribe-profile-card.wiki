@@ -25,10 +25,10 @@ Na het volgen van deze leertaak heb je zelf een visitekaartje ontworpen en gemaa
 
 Deze leertaak wordt behandeld in de eerste week van Sprint 1 met verschillende workshops:
 
-1. [Visitekaartje ontwerpen, maken en online publiceren](https://github.com/fdnd-task/your-tribe-profile-card/wiki/1.-Visitekaartje-ontwerpen,-maken-en-online-publiceren) - Maandag
-2. [CSS Basics, Properties en selectors](https://github.com/fdnd-task/your-tribe-profile-card/wiki/2.-CSS-Basics,-Properties-en-selectors) - Dinsdag
-3. [Breakdown schets](https://github.com/fdnd-task/your-tribe-profile-card/wiki/3.-Breakdown-schets) - Woensdag
-4. [Code/Design review visitekaartje](https://github.com/fdnd-task/your-tribe-profile-card/wiki/5.-Code-Design-Review-visitekaartje) - Vrijdag
+1. [Visitekaartje ontwerpen, maken en online publiceren](https://github.com/fdnd-task/your-tribe-profile-card/wiki/Visitekaartje-ontwerpen,-maken-en-online-publiceren) - Maandag
+2. [CSS Basics, Properties en selectors](https://github.com/fdnd-task/your-tribe-profile-card/wiki/CSS-Basics,-Properties-en-selectors) - Dinsdag
+3. [Breakdown schets](https://github.com/fdnd-task/your-tribe-profile-card/wiki/Breakdown-schets) - Woensdag
+4. [Code/Design review visitekaartje](https://github.com/fdnd-task/your-tribe-profile-card/wiki/Code-Design-Review-visitekaartje) - Vrijdag
 
 <!-- - [JS en Interactie](js-en-interactie.md) - Donderdag -->
 
