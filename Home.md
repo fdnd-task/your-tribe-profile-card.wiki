@@ -1,4 +1,4 @@
-# Sprint 1: Your Tribe
+# Instructies Leertaak Profile Card
 
 Ontwerp en maak met HTML, CSS en JS een visitekaartje.
 
