@@ -1,4 +1,4 @@
-# Instructies Leertaak Profile Card
+# Instructies leertaak Profile Card
 
 Ontwerp en maak met HTML, CSS en JS een visitekaartje.
 
