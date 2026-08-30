@@ -128,14 +128,14 @@ De vormgeving van een webpagina worden vastgelegd in Cascading Style Sheets (CSS
 
   1. Kun je zien op welke regel in het HTML document het CSS bestand wordt gekoppeld?
   2. Open het ```styles/style.css``` bestand in een editor. 
-  3. Op regel 28 en 29 wordt de achtergrondkleur vastgelegd in de regels:
+  3. Op regel 46 en 47 wordt de achtergrondkleur vastgelegd in de regels:
 ```CSS
 background: rgb(0,239,255);
 background: linear-gradient(0deg, rgba(0,239,255,1) 40%, #4e54c8 100%);
 ```
   De eerste waarde stelt een kleur in met RGB notatie. Voer de RGB waarde voor jouw achtergrondkleur in. Als je het interessant vindt, mag je proberen de gradient naar je hand te zetten :)
 
-  4. Op regel 15 staat ```color: #10214e```. Deze regel legt de normale tekstkleur van het bestand vast in hexadecimale notatie. Pas ook deze kleur aan naar jouw kleurenpalet.
+  4. Op regel 25 staat ```color: #10214e```. Deze regel legt de normale tekstkleur van het bestand vast in hexadecimale notatie. Pas ook deze kleur aan naar jouw kleurenpalet.
   5. Zoek het bestand verder door en zet alle ```background``` en ```color``` declaraties naar jouw hand.
   6. In het bestand wordt ook de stijl bepaald van twee SVG iconen. De eigenschap die hier voor de kleur gebruikt wordt, is ```stroke```. Als je het tof vindt, kan je ook die kleuren aanpassen aan jouw kleurenpalet.
 
