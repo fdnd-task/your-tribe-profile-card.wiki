@@ -2,7 +2,6 @@
 
 Ontwerp en maak met HTML, CSS en JS een visitekaartje.
 
-![image](https://user-images.githubusercontent.com/1391509/188114337-54f6a9eb-dc0c-42e9-a455-6ac636edb7c6.jpeg)
 
 ### Context
 
@@ -12,6 +11,8 @@ Deze leertaak hoort bij Sprint 1 "Your Tribe". Dit is een leertaak die je indivi
 ### Briefing
 
 Elke frontender bij FDND stelt zichzelf binnen de tribe voor door middel van een visitekaartje. Maak een visitekaartje op basis van [dit voorbeeld](https://fdnd-task.github.io/your-tribe-profile-card/) en publiceer dat via GitHub Pages.
+
+![image](https://user-images.githubusercontent.com/1391509/188114337-54f6a9eb-dc0c-42e9-a455-6ac636edb7c6.jpeg)
 
 
 ### Doel van deze opdracht
