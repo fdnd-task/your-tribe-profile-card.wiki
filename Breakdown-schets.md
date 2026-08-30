@@ -32,13 +32,22 @@ _Een lijst met links bestaat uit `<a>` in een `<li>` in een `<ul>`_
 
 _GitHub handles van jouw docenten:_
 
+| Squad 1k |       | 
+| -------- | -------- | 
+| Koop | @KoopReynders |  
+| Joost | @joostf |
+| Krijn | @KrijnHoetmer | 
+| Sanne  | @shooft |
+| Suus | @suustenvoorde |
+
+<!--
 | Squad 1i |       | Squad 1J      |       |
 | -------- | -------- | -------- | -------- |
 | Koop | @KoopReynders | Krijn | @KrijnHoetmer | 
 | Joost | @joostf | Cyd | @cydstumpel |
 |   |  | Sanne  | @shooft |
 |   |  | Suus | @suustenvoorde |
-
+-->
 
 6. Begin met coderen van je nieuwe ontwerp. Gooi de bestaande HTML in de `<body>` weg en gebruik je breakdown schets als uitgangspunt om nieuwe HTML te schrijven.
 
