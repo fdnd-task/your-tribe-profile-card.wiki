@@ -26,7 +26,7 @@ Na het volgen van deze leertaak heb je zelf een visitekaartje ontworpen en gemaa
 Deze leertaak wordt behandeld in de eerste week van Sprint 1 met verschillende workshops:
 
 - [Visitekaartje ontwerpen, maken en online publiceren](wiki/1.-Visitekaartje-ontwerpen,-maken-en-online-publiceren) - Maandag
-- [CSS Basics, Properties en selectors](css-basics-properties-en-selectors.md) - Dinsdag
+- [CSS Basics, Properties en selectors](https://github.com/fdnd-task/your-tribe-profile-card/wiki/2.-CSS-Basics,-Properties-en-selectors) - Dinsdag
 - [Breakdown schets](breakdown-schets.md) - Woensdag
 - [Code/Design review visitekaartje](code-design-review-visitekaartje.md) - Vrijdag
 
