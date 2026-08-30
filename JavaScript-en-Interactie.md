@@ -1,4 +1,4 @@
-_In de workshop JS en Interactie van donderdag 3/9/2026 wordt uitgelegd wat je moet doen._
+~~_In de workshop JS en Interactie van donderdag 4/9/2025 wordt uitgelegd wat je moet doen._~~
 
 De afgelopen dagen hebben we ons ondergedompeld in HTML en CSS. Maar er is nog een belangrijke taal voor een frontender: JavaScript. Een programmeertaal die we als derde laag op het Web kunnen inzetten. Nadat we ons fundament in gestructureerde HTML hebben opgezet, en met CSS de browser een aantal styling hints hebben gegeven, kunnen we met JavaScript (JS) in veel gevallen nog extra functionaliteit en interactie toevoegen.
 
