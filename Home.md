@@ -1,4 +1,4 @@
-# Instructies leertaak Profile Card
+# Instructies leertaak Your Tribe Profile Card
 
 Ontwerp en maak met HTML, CSS en JS een visitekaartje.
 
