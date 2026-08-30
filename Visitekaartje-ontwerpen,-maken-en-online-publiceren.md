@@ -29,7 +29,7 @@ In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voere
 
 ## Ontwerpen (60 min)
 
-Bij de start van de ontwerpfase weet je wat het doel en het resultaat van je project zijn. In de ontwerpfase neem je ontwerpbeslissingen en zorg je dat je precies weet wat je moet gaan bouwen.  
+In de ontwerpfase neem je ontwerpbeslissingen en zorg je dat je precies weet wat je moet gaan bouwen.  
 
 Nu wordt het tijd om te kijken hoe het resultaat eruit zou kunnen zien. 
 
