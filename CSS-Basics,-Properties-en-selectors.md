@@ -8,13 +8,14 @@ Om te onderzoeken wat een browser met CSS zoal kan, gaan we eerst websites _insp
 
 ## Elementen inspecteren
 
-Open je visitekaartje, klik met je rechtermuis op een willekeurig element op de pagina, en kies _Inspect_.
+Open je visitekaartje, klik met je rechtermuis op een willekeurig element op de pagina, en kies _Inspect_. 
+(Gebruik je Safari, zet bij Settings dan de “Features for web developers” aan. Dit staat standaard uit)
 
 <img width="756" alt="image" src="https://github.com/user-attachments/assets/40c71e08-e400-4eea-b43d-9fce13002239">
 
 ### Safari
 
-Gebruik je Safari, zet bij Settings dan de “Features for web developers” aan. Dit staat standaard uit.
+
 
 <img width="851" alt="image" src="https://github.com/user-attachments/assets/4d9832f8-4973-4763-a6f1-0fc6c6e3cce8">
 
