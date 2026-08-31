@@ -74,9 +74,10 @@ Dit heet ook wel [CSS Zen Garden](https://csszengarden.com/) en is een opdracht 
 
 Bronnen die bij de workshop van vandaag horen:
 - Alles over CSS: https://developer.mozilla.org/en-US/docs/Web/CSS
-- CSS Reference: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
-- CSS Comments: https://developer.mozilla.org/en-US/docs/Web/CSS/Comments
-- CSS Selectors: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors
+- CSS selectors and combinators: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Selectors/Selectors_and_combinators
+<!-- - CSS Comments: https://developer.mozilla.org/en-US/docs/Web/CSS/Comments -->
+<!-- - CSS Reference: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference -->
+<!-- - CSS Selectors: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors -->
 
 
 Wil je leren over CSS en weet je niet waar je moet beginnen? Probeer dan deze bron:
