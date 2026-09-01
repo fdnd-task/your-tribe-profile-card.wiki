@@ -1,4 +1,4 @@
-_In de workshop CSS Basics van dinsdag 1/9/2026 wordt uitgelegd wat je moet doen._
+_In de workshop CSS Basics van dinsdag 1/9/2026 wordt uitgelegd wat je moet doen en kan je vragen stellen._
 
 Gisteren ben je aan de slag gegaan met je eerste visitekaartje. Waarschijnlijk heb je wat teksten in HTML aangepast, en heb je een aantal _properties_ en _values_ in CSS (_Cascading Style Sheets_) veranderd. Misschien heb je ook al een _selector_ aangeraakt en naar je hand gezet, en vraag je je af wat nu de volgende stap is. In deze workshop gaan we iets dieper in op deze onderwerpen, bekijken we hoe uitgebreid CSS eigenlijk is, en staan we stil bij één van de coolste tools uit de gereedschapskist van een frontend developer, de dev tools!
 
@@ -105,7 +105,9 @@ p {
 
 
 ### Class selector
-Een _class selector_ selecteert een HTML elementen met een class. Dat betekent dat je in HTML een element een class attribuut kan meegeven en dat kan gebruiken in CSS om het te stylen. Dat ziet er zo uit, `p` met de class krijgt een style, de `p` zonder class niet:
+Een _class selector_ selecteert een HTML elementen met een class. Dat betekent dat je in HTML een element een class attribuut kan meegeven en dat kan gebruiken in CSS om het te stylen. Een voordeel van een class selector gebruiken is dat je meerdere elementen dezelfde class kan geven, die krijgen dan dezelfde styling. 
+
+Dat ziet er zo uit, `p` met de class krijgt een style, de `p` zonder class niet:
 
 
 ```html
@@ -131,7 +133,10 @@ Een _class selector_ selecteert een HTML elementen met een class. Dat betekent d
 ``` 
 
 ### ID selector
-Een _id selector_ selecteert een HTML elementen met een id. Een HTML element kan een id hebben, in CSS kan je dat gebruiken om te stylen. Dat ziet er zo uit:
+Een _id selector_ selecteert een HTML elementen met een bepaald id. Een HTML element kan een id attribuut geven, in CSS kan je dat gebruiken om te stylen.
+Elke id moet uniek zijn, je kan in HTML dus niet hetzelfde id gebruiken voor verschillende elementen, zoals met een class wel kan. 
+
+Het stylen van een HTML element met een id ziet er zo uit:
 
 ```html
 <!-- HTML -->
