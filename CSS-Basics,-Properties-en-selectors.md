@@ -198,8 +198,9 @@ Bronnen die bij de workshop van vandaag horen:
 Wil je leren over CSS en weet je niet waar je moet beginnen? Probeer dan deze bron:
 - CSS first steps: https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps
 
-Wil je een browser die ontwikkelen nog makkelijker maakt?
-- 🚀 Installeer dan https://polypane.app (gratis voor studenten via [GitHub](https://polypane.app/github-students/))
-
 Zin in een spelletje 🕹️ en oefenen met verschillende CSS Selectors? 
 - Probeer level 32 te halen op https://flukeout.github.io
+
+
+💪 Wil je een browser die ontwikkelen nog makkelijker maakt?
+- 🚀 Installeer dan https://polypane.app (gratis voor studenten via [GitHub](https://polypane.app/github-students/))
