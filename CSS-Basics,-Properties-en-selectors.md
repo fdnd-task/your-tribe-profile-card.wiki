@@ -124,7 +124,7 @@ Een _class selector_ selecteert een HTML elementen met een class. Dat betekent d
 ```css
 /* CSS met een class selector */
 
-p.slogan {
+.slogan {
   font-size:1.25em;
   color:#030711;
 }
