@@ -105,7 +105,8 @@ p {
 
 
 ### Class selector
-Een _class selector_ selecteert een HTML elementen met een class. Dat betekent dat je in HTML een element een class attribuut kan meegeven en dat kan gebruiken in CSS om het te stylen. Een voordeel van een class selector gebruiken is dat je meerdere elementen dezelfde class kan geven, die krijgen dan dezelfde styling. 
+Een _class selector_ selecteert een HTML elementen met een class. Dat betekent dat je in HTML een element een class attribuut kan meegeven en dat kan gebruiken in CSS om het te stylen. 
+Een voordeel van een class selector gebruiken is dat je meerdere elementen dezelfde class kan geven, die krijgen dan dezelfde styling. 
 
 Dat ziet er zo uit, `p` met de class krijgt een style, de `p` zonder class niet:
 
@@ -133,7 +134,7 @@ Dat ziet er zo uit, `p` met de class krijgt een style, de `p` zonder class niet:
 ``` 
 
 ### ID selector
-Een _id selector_ selecteert een HTML elementen met een bepaald id. Een HTML element kan een id attribuut geven, in CSS kan je dat gebruiken om te stylen.
+Een _id selector_ selecteert een HTML elementen met een bepaald id. Je kan een HTML element een id attribuut meegeven, in CSS kan je dat gebruiken om te stylen.
 Elke id moet uniek zijn, je kan in HTML dus niet hetzelfde id gebruiken voor verschillende elementen, zoals met een class wel kan. 
 
 Het stylen van een HTML element met een id ziet er zo uit:
