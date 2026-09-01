@@ -15,7 +15,8 @@ Je gaat een breakdown schets maken van het ontwerp dat je maandag hebt bedacht. 
 1. Teken de schets van maandag netjes na met een zwarte pen.
 2. Teken met een rode pen om alle “content” onderdelen een rechthoekig blok en schrijf het HTML element erbij. Als je niet weet welk element je nodig hebt, kun je dit gaan onderzoeken. Kijk bij de [HTML reference van MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element), vraag aan je tafel of aan een docent. 
 
-_HTML elementen zijn allemaal rechthoekig in de browser. Als je HTML elementen alleen een border kleur geeft,<br> dan kun je dit zien:_  
+_HTML elementen zijn allemaal rechthoekig in de browser.  
+Als je HTML elementen alleen een border kleur geeft, dan kun je dit zien:_  
 <img width="613" alt="image" src="https://github.com/user-attachments/assets/244151fd-c337-4c02-8c2f-3863a83a5259">
 
 3. Teken vervolgens een blok voor de _containers_ en schrijf de HTML elementen erbij.
