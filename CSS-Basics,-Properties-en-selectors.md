@@ -12,7 +12,7 @@ Daarna gaan we bekijken wat CSS selectors zijn en hoe ze werken.
 
 ### Elementen inspecteren
 
-Open de [FDND website](https://fdnd.nl) in een browser, klik met je rechtermuis op een willekeurig element op de pagina, en kies _Inspect_. 
+Open je visitekaartje in een browser, klik met je rechtermuis op een willekeurig element op de pagina, en kies _Inspect_ of _Inspect Element_.  
 (Gebruik je Safari, zet bij Settings dan de “Features for web developers” aan. Dit staat standaard uit)
 
 <img width="756" alt="image" src="https://github.com/user-attachments/assets/40c71e08-e400-4eea-b43d-9fce13002239">
