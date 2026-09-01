@@ -64,7 +64,7 @@ Er bestaan veel verschillende _selectors_ in CSS. Hieronder staan een aantal uit
 
 
 ### Type selector
-De _type selector_ in CSS selecteert de HTML elementen in de DOM op _Node name_. Dat betekent dat je het HTML element zelf kengebruiken om het in CSS te selecteren. Dat ziet er zo uit, de html elementen `body`, `h1` en `p` krijgen in CSS hun styling met behulp van een type selector: 
+De _type selector_ in CSS selecteert de HTML elementen in de DOM op _Node name_. Dat betekent dat je het HTML element zelf ken gebruiken om het in CSS te selecteren. Dat ziet er zo uit, de HTML elementen `body`, `h1` en `p` krijgen in CSS hun styling met behulp van een type selector: 
 
 ```html
 <!-- HTML -->
@@ -131,7 +131,7 @@ p.slogan {
 ``` 
 
 ### ID selector
-Een _id selector_ selecteert een HTML elementen met een id. Een HTML element kan een id hebben, in in CSS kan je dat gebruiken om te stylen. Dat ziet er zo uit:
+Een _id selector_ selecteert een HTML elementen met een id. Een HTML element kan een id hebben, in CSS kan je dat gebruiken om te stylen. Dat ziet er zo uit:
 
 ```html
 <!-- HTML -->
