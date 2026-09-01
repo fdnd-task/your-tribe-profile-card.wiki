@@ -89,7 +89,7 @@ De `H1` heeft nu een rode kleur gekregen.
 Voordat je verder gaat met ontwerpen en bouwen van je eigen visitekaartje gaan we eerst de CSS van de leertaak bekijken. In de leertaak staat al code klaar die je kan gebruiken, in het CSS file `style.css` staan _comments_ met uitleg per _selector_. Bekijk met je tafel de CSS, bespreek alle code, lees alle _comments_, snap je al wat er staat uitgelegd? Welke _selectors_ herken je, welke _properties_ ken je al en welke nog niet?
 
 
-### 👉 Zelf properties en selectors toepassen op je visitekaartje
+### Zelf properties en selectors toepassen op je visitekaartje
 
 1. Schrijf in je schets van maandag de CSS properties die je nodig denkt te gaan hebben. [Bekijk hier welke er zijn in CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference#index).
 2. Breid daarna je CSS code uit met [selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors), properties en values.
