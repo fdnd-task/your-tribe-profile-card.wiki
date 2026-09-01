@@ -45,13 +45,14 @@ Om een HTML element te stylen gebruik je _selectors_. Met een _selector_ selecte
 <!-- De HTML van een website -->
 
 <h1>Jane Doe</h1>
+
 ```
 
 ```css
 /* Styling van het h1 element in CSS */
 
 h1 { /* Dit is de selector */
-  color: red; /* Dit is de property `color` met de value `red`
+  color: red; /* Dit is de property `color` met de value `red` */
 }
 
 ```
@@ -59,20 +60,88 @@ h1 { /* Dit is de selector */
 De `H1` heeft nu een rode kleur gekregen. 
 
 
+Er bestaan veel verschillende _selectors_ in CSS. Hieronder staan een aantal uitgelegd die ook in de CSS van de leertaak staan. 
+
 
 ### Type selector
+De _type selector_ in CSS selecteert de HTML elementen in de DOM op _Node name_. Dat betekent dat je het HTML element zelf kengebruiken om het in CSS te selecteren. Dat ziet er zo uit, de html elementen `body`, `h1` en `p` krijgen in CSS hun styling met behulp van een type selector: 
+
+```html
+<!-- HTML -->
+
+  <body>
+    
+    <article>
+      
+      <header>
+        
+        <h1>Jane Doe</h1>
+        
+        <p class="slogan"><em>Creatieve Frontend Developer in spé</em></p>
+
+```
+
+```css
+/* CSS met type selectors */
+
+body {
+  font-family: Helvetica;
+  font-size: 24px;
+  color: #10214e;
+}
+h1 {
+  margin: 2rem 0 1rem 0; 
+  color: gold; 
+}
+p {
+  font-size: 1.25em;
+  color: #030711;
+}
+```
 
 
 ### Class selector
+Een _class selector_ selecteert een HTML elementen die een class heeft. Dat betekent dat je in HTML een element een class attribuut kan meegeven en dat kan gebruiken in CSS om het te stylen. Dat ziet er zo uit, `p` met de class krijgt een style, de `p` zonder class niet:
 
+
+```html
+<!-- HTML -->
+      <p class="slogan"><em>Creatieve Frontend Developer in spé</em></p>
+
+      <p>Het WEB is te gek! <br> Met HTML, CSS en JS kan ik vette, interactieve web apps maken.</p>
+
+```
+
+```css
+/* CSS met een class selector */
+
+p.slogan {
+  font-size:1.25em;
+  color:#030711;
+}
+``` 
 
 ### ID selector
+Een _id selector_ selecteert een HTML elementen die een id heeft. Een HTML element kan een id hebben, in in CSS kan je dat gebruiken om te stylen. Dat ziet er zo uit:
 
+```html
+<!-- HTML -->
+      <header id="intro">
+        
+        <p>Inleiding van een pagina</p>
 
-### Pseudo-class selector
+      </header>
 
+```
 
-### Combinators and separators
+```css
+/* CSS met een id selector */
+
+#intro {
+  font-size:1.25em;
+  color:#030711;
+}
+``` 
 
 
 
