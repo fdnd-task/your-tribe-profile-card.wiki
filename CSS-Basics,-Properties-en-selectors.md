@@ -37,8 +37,44 @@ Voer deze 7 opdrachten stap voor stap uit. Schrijf de _schuine_ woorden op het w
 
 ## CSS Selectors en properties
 
-Korte uitleg over selectors, properties en values.
-Uitleggen welke basis type selectors er zijn, 
+CSS betekent _Cascading Style Sheets_. Met CSS kan je de HTML elementen van je website stylen. Je kan bijvoorbeeld de layout bepalen met _Flexbox_, _Grid_ of de _Position_ van een element bepalen. Je kan elementen een kleur geven, lettertypes bepalen en animaties maken.
+
+Om een HTML element te stylen gebruik je _selectors_. Met een _selector_ selecteer je een HTML element waarna je het een style kan geven. Dat ziet er bijvoorbeeld zo uit: 
+
+```html
+<!-- De HTML van een website -->
+
+<h1>Jane Doe</h1>
+```
+
+```css
+/* Styling van het h1 element in CSS */
+
+h1 { /* Dit is de selector */
+  color: red; /* Dit is de property `color` met de value `red`
+}
+
+```
+
+De `H1` heeft nu een rode kleur gekregen. 
+
+
+
+### Type selector
+
+
+### Class selector
+
+
+### ID selector
+
+
+### Pseudo-class selector
+
+
+### Combinators and separators
+
+
 
 ### 👉 Opdracht Selectors
 
@@ -48,7 +84,7 @@ Uitleggen welke basis type selectors er zijn,
 
 ## Doorwerken aan je visitekaartje
 
-CSS van de leertaak analyseren, comments lezen en bespreken.
+Voordat je verder gaat met ontwerpen en bouwen van je eigen visitekaartje gaan we eerst de CSS van de leertaak bekijken. In de leertaak staat al code klaar die je kan gebruiken, in het CSS file `style.css` staan _comments_ met uitleg per _selector_. Bekijk met je tafel de CSS, loop stap voor stap door de code, lees alle _comments_, snap je al wat er staat uitgelegd? Welke _selectors_ herken je, welke _properties_ ken je je en welke nog niet?
 
 
 ### 👉 Zelf properties en selectors toepassen op je visitekaartje
