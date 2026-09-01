@@ -84,7 +84,9 @@ De `H1` heeft nu een rode kleur gekregen.
 
 ## Doorwerken aan je visitekaartje
 
-Voordat je verder gaat met ontwerpen en bouwen van je eigen visitekaartje gaan we eerst de CSS van de leertaak bekijken. In de leertaak staat al code klaar die je kan gebruiken, in het CSS file `style.css` staan _comments_ met uitleg per _selector_. Bekijk met je tafel de CSS, loop stap voor stap door de code, lees alle _comments_, snap je al wat er staat uitgelegd? Welke _selectors_ herken je, welke _properties_ ken je je en welke nog niet?
+### CSS Comments van de leertaak lezen en begrijpen
+
+Voordat je verder gaat met ontwerpen en bouwen van je eigen visitekaartje gaan we eerst de CSS van de leertaak bekijken. In de leertaak staat al code klaar die je kan gebruiken, in het CSS file `style.css` staan _comments_ met uitleg per _selector_. Bekijk met je tafel de CSS, bespreek alle code, lees alle _comments_, snap je al wat er staat uitgelegd? Welke _selectors_ herken je, welke _properties_ ken je al en welke nog niet?
 
 
 ### 👉 Zelf properties en selectors toepassen op je visitekaartje
