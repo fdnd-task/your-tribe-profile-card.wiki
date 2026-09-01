@@ -79,6 +79,10 @@ De _type selector_ in CSS selecteert de HTML elementen in de DOM op _Node name_.
         
         <p class="slogan"><em>Creatieve Frontend Developer in spé</em></p>
 
+      </header>
+
+    </article>
+
 ```
 
 ```css
@@ -106,9 +110,14 @@ Een _class selector_ selecteert een HTML elementen met een class. Dat betekent d
 
 ```html
 <!-- HTML -->
-      <p class="slogan"><em>Creatieve Frontend Developer in spé</em></p>
 
-      <p>Het WEB is te gek! <br> Met HTML, CSS en JS kan ik vette, interactieve web apps maken.</p>
+      <p class="slogan">
+         <em>Creatieve Frontend Developer in spé</em>
+      </p>
+
+      <p>
+         Het WEB is te gek! <br> Met HTML, CSS en JS kan ik vette, interactieve web apps maken.
+      </p>
 
 ```
 
@@ -126,6 +135,7 @@ Een _id selector_ selecteert een HTML elementen met een id. Een HTML element kan
 
 ```html
 <!-- HTML -->
+
       <header id="intro">
         
         <p>Inleiding van een pagina</p>
@@ -143,7 +153,7 @@ Een _id selector_ selecteert een HTML elementen met een id. Een HTML element kan
 }
 ``` 
 
-Maar er zijn nog veel meer selectors, die ga je nu zelf onderzoeken:
+Maar er zijn nog veel meer selectors, zoals Pseudo-class selector en Attribute selectors, en je kan selectors combineren met Combinators and separators. Die ga je nu zelf onderzoeken:
 
 ### 👉 Opdracht Selectors
 
