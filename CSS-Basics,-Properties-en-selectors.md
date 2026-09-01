@@ -24,7 +24,7 @@ Hierna krijg je de developer tools van je browser te zien. Die van Firefox zien 
 
 ### 👉 Opdracht Dev tools
 
-Voer de 7 opdrachten stap voor stap uit. Schrijf de _schuine_ woorden op het whiteboard en bespreek met je tafel wat ze betekenen.
+Voer deze 7 opdrachten stap voor stap uit. Schrijf de _schuine_ woorden op het whiteboard en bespreek met je tafel wat ze betekenen.
 
 1. Onderzoek wat je kunt doen met het deel waar je de HTML ziet (dit noemen we de DOM, het _Document Object Model_, en alle styling wordt via _selectors_ toegepast op de DOM).
 2. Pas enkele CSS _values_ aan, en kijk wat er gebeurt als je dat doet.
