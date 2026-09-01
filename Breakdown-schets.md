@@ -10,7 +10,7 @@ Door blokken in de schets te tekenen voor de HTML, de CSS properties te annotere
 
 ### Aanpak
 
-Je gaat een breakdown schets maken van het ontwerp dat je maandag hebt bedacht. Dit is het uitgangspunt van een (nieuw) ontwerp dat je gaat maken!
+Je gaat een breakdown schets maken van het ontwerp dat je maandag hebt bedacht. Dit is het uitgangspunt van het ontwerp dat je gaat maken!
 
 1. Teken de schets van maandag netjes na met een zwarte pen.
 2. Teken met een rode pen om alle “content” onderdelen een rechthoekig blok en schrijf het HTML element erbij. Als je niet weet welk element je nodig hebt, kun je dit gaan onderzoeken. Kijk bij de [HTML reference van MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element), vraag aan je tafel of aan een docent. 
