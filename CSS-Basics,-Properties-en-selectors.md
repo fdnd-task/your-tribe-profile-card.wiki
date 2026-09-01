@@ -183,7 +183,7 @@ Voordat je verder gaat met ontwerpen en bouwen van je eigen visitekaartje gaan w
 
 ### Hoe ga je nu verder?
 
-🛠️ Ga vanmiddag verder met het uitpluizen van verschillende selectors, properties en values van CSS. Pas de bestaande CSS aan naar je eigen voorkeuren, en vergeet niet je werk via GitHub [te integreren](https://github.com/fdnd-task/your-tribe-profile-card/blob/main/docs/visitekaartje-ontwerpen-maken-en-online-publiceren.md#integreren-15-min) en [te testen](https://github.com/fdnd-task/your-tribe-profile-card/blob/main/docs/visitekaartje-ontwerpen-maken-en-online-publiceren.md#testen-15-min) als het live staat.
+🛠️ Ga vanmiddag verder met het uitpluizen van verschillende selectors, properties en values van CSS. Pas de bestaande CSS aan naar je eigen voorkeuren, en vergeet niet je werk via GitHub [te integreren](https://github.com/fdnd-task/your-tribe-profile-card/wiki/visitekaartje-ontwerpen-maken-en-online-publiceren.md#integreren-15-min) en [te testen](https://github.com/fdnd-task/your-tribe-profile-card/wiki/visitekaartje-ontwerpen-maken-en-online-publiceren.md#testen-15-min) als het live staat.
 
 💪 Ben je al goed met code? Dan hebben we een uitdagende opdracht voor jou! Gooi alle CSS uit jouw repo weg en probeer zonder de HTML elementen aan te passen jouw visitekaartje te bouwen. Je mag wel de content, zoals je naam en je skills aanpassen, maar niet de HTML elementen. 
 Dit heet ook wel [CSS Zen Garden](https://csszengarden.com/) en is een opdracht die frontenters al sinds 2003 doen om te laten zien wat er allemaal met CSS kan. Bekijk de designs op de CSS Zen Garden maar eens ... 
