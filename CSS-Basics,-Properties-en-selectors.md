@@ -18,13 +18,11 @@ Open je visitekaartje in een browser, klik met je rechtermuis op een willekeurig
 <img width="756" alt="image" src="https://github.com/user-attachments/assets/40c71e08-e400-4eea-b43d-9fce13002239">
 
 
-### Devtools analyseren
-
 Hierna krijg je de developer tools van je browser te zien. Die van Firefox zien er zo uit. Browsers verschillen onderling iets, maar grofweg kunnen we er hetzelfde mee. Welke tools je kiest, maakt dus niet uit, en is vooral een kwestie van gewenning en voorkeur.
 
 <img width="1176" alt="image" src="https://github.com/user-attachments/assets/acda65af-e696-4c4b-9c3c-c064de1d1703">
 
-### 👉 Opdracht
+### 👉 Opdracht Dev tools
 
 Voer de 7 opdrachten stap voor stap uit. Schrijf de _schuine_ woorden op het whiteboard en bespreek met je tafel wat ze betekenen.
 
@@ -42,7 +40,7 @@ Voer de 7 opdrachten stap voor stap uit. Schrijf de _schuine_ woorden op het whi
 Korte uitleg over selectors, properties en values.
 Uitleggen welke basis type selectors er zijn, 
 
-### 👉 Opdracht
+### 👉 Opdracht Selectors
 
 1. Schrijf met je tafel zoveel mogelijk voorbeelden van verschillende selectors op jullie whiteboard. Gebruik bronnen zoals MDN en vraag ook ChatGPT om hulp. (Bij FDND vinden we het prima als je “AI” als sparring partner gebruikt, zolang je zelf blijft nadenken over de antwoorden, en code en teksten niet rechtstreeks gebruikt in je werk. [Meer info en uitleg hierover](https://docs.fdnd.nl/onderwijs.html#hoe-ai-niet-te-gebruiken) vind je op docs.)
 2. Als jullie denken ze allemaal te hebben, post dan een foto van jullie lijst in het Sprint 1 kanaal op Teams.
