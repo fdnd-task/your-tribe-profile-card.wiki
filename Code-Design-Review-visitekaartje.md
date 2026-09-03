@@ -20,7 +20,7 @@ Hieronder staat een leidraad voor de review die je op het werk van een andere st
 Zorg ook dat je zelf feedback krijgt! 
 Schrijf altijd nette teksten in een issue en probeer een bron of voorbeeld bij te voegen als je een tip of verbeterpunt hebt. 
 
-Doe de review in tweetallen of drietallen en bespreek alles wat je tegenkomt. Doe minimaal 3 keer een Code/Design review voor andere studenten uit je squad.
+Doe de review in tweetallen en bespreek alles wat je tegenkomt. Doe minimaal 2 keer een Code/Design review uit je squad. Tip: Je kunt een ander duo kiezen en voor elkaar de review doen. Zo weet je dat je zelf ook feedback ontvangt.
 
 1. Test of de HTML goed is door een _HTML validator check_ te doen via de W3C website: https://validator.w3.org. Schrijf een issue als er in de test problemen naar voren zijn gekomen.
 2. Bekijk de CSS, zijn enkele selectors en properties uitgelegd met comments in de code? Gebruik de [CSS reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference) om te kijken of de uitleg klopt. 
