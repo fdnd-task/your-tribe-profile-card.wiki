@@ -1,4 +1,4 @@
-_In de workshop Code Design Review Visitekaartje van vrijdag 4/9/2026 wordt uitgelegd wat je moet doen._
+_In de workshop Code & Design Review Visitekaartje van vrijdag 4/9/2026 wordt uitgelegd wat je moet doen._
 
 Een van de fases van de Development Lifecycle (DLC) is _Testen_. Dit doen frontenders o.a. door regelmatig een _code and design review_ te doen met collega's. 
 Bij FDND doen we elke vrijdag zo'n review en bekijken we elkaars code en design. 
